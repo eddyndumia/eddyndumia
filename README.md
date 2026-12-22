@@ -1,6 +1,6 @@
 # Eddy Ndumia
 
-Software developer in Nairobi. Final year of a B.Sc. in Mathematics and Computer Science at JKUAT, graduating December 2026. Head of Technology and Digital Products at Famyard Enterprises. Most interested in software for payments, finance and data.
+Software developer in Nairobi. I studied Mathematics and Computer Science at JKUAT and graduated in 2026. Head of Technology and Digital Products at Famyard Enterprises. Most interested in software for payments, finance and data.
 
 **Work**
 
